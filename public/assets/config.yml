@@ -10,6 +10,10 @@ columns: 4
 
 connectivityCheck: true
 
+# 自定义样式
+stylesheet:
+  - "assets/custom.css"
+
 services:
   # 常用工具
   - name: "常用工具"
@@ -36,7 +40,7 @@ services:
       - name: "Excalidraw"
         subtitle: "在线白板与流程图"
         icon: "fas fa-pen-ruler"
-        url: "https://excalidraw.shanfeng.ink"
+        url: "https://excalidraw.com"
         target: "_blank"
 
   # 影音娱乐
@@ -89,8 +93,7 @@ services:
         url: "https://hoppscotch.io"
         target: "_blank"
 
-
-  # 亿科官网
+  # 亿科官网（暂时隐藏）
   # - name: "亿科官网"
   #   icon: "fas fa-building"
   #   items:
@@ -99,7 +102,7 @@ services:
   #       icon: "fas fa-industry"
   #       url: "https://sxykdz.shanfeng.ink/"
   #       target: "_blank"
-
+  #
   #     - name: "亿科管理后台"
   #       subtitle: "官网内容管理系统"
   #       icon: "fas fa-user-shield"
