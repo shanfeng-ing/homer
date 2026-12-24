@@ -91,17 +91,17 @@ services:
 
 
   # 亿科官网
-  - name: "亿科官网"
-    icon: "fas fa-building"
-    items:
-      - name: "亿科官方网站"
-        subtitle: "Shaanxi Yike Electronic Technology"
-        icon: "fas fa-industry"
-        url: "https://sxykdz.shanfeng.ink/"
-        target: "_blank"
+  # - name: "亿科官网"
+  #   icon: "fas fa-building"
+  #   items:
+  #     - name: "亿科官方网站"
+  #       subtitle: "Shaanxi Yike Electronic Technology"
+  #       icon: "fas fa-industry"
+  #       url: "https://sxykdz.shanfeng.ink/"
+  #       target: "_blank"
 
-      - name: "亿科管理后台"
-        subtitle: "官网内容管理系统"
-        icon: "fas fa-user-shield"
-        url: "https://sxykdz.shanfeng.ink/admin/"
-        target: "_blank"
+  #     - name: "亿科管理后台"
+  #       subtitle: "官网内容管理系统"
+  #       icon: "fas fa-user-shield"
+  #       url: "https://sxykdz.shanfeng.ink/admin/"
+  #       target: "_blank"
