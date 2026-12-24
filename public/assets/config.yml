@@ -1,0 +1,60 @@
+
+title: "Shanfeng 导航"
+subtitle: "我的个人数字空间"
+logo: "assets/logo.png"
+
+header: true
+footer: false
+theme: default
+
+services:
+  - name: "常用工具"
+    icon: "fas fa-tools"
+    items:
+      - name: "IT-Tools"
+        subtitle: "程序员工具箱"
+        icon: "fas fa-toolbox"
+        url: "https://tools.shanfeng.ink"
+        target: "_blank"
+
+      - name: "Hoppscotch"
+        subtitle: "在线 API 测试"
+        icon: "fas fa-code"
+        url: "https://hoppscotch.shanfeng.ink"
+        target: "_blank"
+
+      - name: "GitHub"
+        subtitle: "代码托管平台"
+        icon: "fab fa-github"
+        url: "https://github.com"
+        target: "_blank"
+
+  - name: "影音娱乐"
+    icon: "fas fa-film"
+    items:
+      - name: "MoonTV"
+        subtitle: "在线影视"
+        icon: "fas fa-tv"
+        url: "https://tv.shanfeng.ink"
+        target: "_blank"
+
+  - name: "开发平台"
+    icon: "fas fa-code"
+    items:
+      - name: "Cloudflare"
+        subtitle: "云端部署管理"
+        icon: "fas fa-cloud"
+        url: "https://dash.cloudflare.com"
+        target: "_blank"
+
+      - name: "Vercel"
+        subtitle: "前端部署平台"
+        icon: "fas fa-globe"
+        url: "https://vercel.com"
+        target: "_blank"
+
+      - name: "Docker Hub"
+        subtitle: "容器镜像仓库"
+        icon: "fab fa-docker"
+        url: "https://hub.docker.com"
+        target: "_blank"
