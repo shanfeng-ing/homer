@@ -1,60 +1,101 @@
 
 title: "Shanfeng 导航"
-subtitle: "我的个人数字空间"
+subtitle: "Personal Digital Workspace"
 logo: "assets/logo.png"
 
 header: true
 footer: false
 theme: default
+columns: 4
+
+connectivityCheck: true
 
 services:
+  # 常用工具
   - name: "常用工具"
-    icon: "fas fa-tools"
+    icon: "fas fa-toolbox"
     items:
       - name: "IT-Tools"
-        subtitle: "程序员工具箱"
-        icon: "fas fa-toolbox"
+        subtitle: "程序员在线工具箱"
+        icon: "fas fa-tools"
         url: "https://tools.shanfeng.ink"
         target: "_blank"
 
-      - name: "Hoppscotch"
-        subtitle: "在线 API 测试"
-        icon: "fas fa-code"
-        url: "https://hoppscotch.shanfeng.ink"
-        target: "_blank"
-
       - name: "GitHub"
-        subtitle: "代码托管平台"
+        subtitle: "代码托管与开源项目"
         icon: "fab fa-github"
         url: "https://github.com"
         target: "_blank"
 
-  - name: "影音娱乐"
-    icon: "fas fa-film"
-    items:
-      - name: "MoonTV"
-        subtitle: "在线影视"
-        icon: "fas fa-tv"
-        url: "https://tv.shanfeng.ink"
+      - name: "ChatGPT"
+        subtitle: "AI 智能助手"
+        icon: "fas fa-robot"
+        url: "https://chatgpt.com"
         target: "_blank"
 
+      - name: "Excalidraw"
+        subtitle: "在线白板与流程图"
+        icon: "fas fa-pen-ruler"
+        url: "https://excalidraw.com"
+        target: "_blank"
+
+  # 影音娱乐
+  - name: "影音娱乐"
+    icon: "fas fa-photo-video"
+    items:
+      - name: "MoonTV"
+        subtitle: "在线影视播放"
+        icon: "fas fa-film"
+        url: "https://moontv.shanfeng.ink/"
+        target: "_blank"
+
+  # 开发平台
   - name: "开发平台"
     icon: "fas fa-code"
     items:
       - name: "Cloudflare"
-        subtitle: "云端部署管理"
+        subtitle: "云端服务管理"
         icon: "fas fa-cloud"
         url: "https://dash.cloudflare.com"
         target: "_blank"
 
-      - name: "Vercel"
-        subtitle: "前端部署平台"
+      - name: "Cloudflare Pages"
+        subtitle: "网站部署管理"
+        icon: "fas fa-layer-group"
+        url: "https://dash.cloudflare.com/?to=/:account/pages"
+        target: "_blank"
+
+      - name: "OpenFlareStack"
+        subtitle: "Cloudflare 项目资源"
         icon: "fas fa-globe"
-        url: "https://vercel.com"
+        url: "https://openflarestack.com/"
         target: "_blank"
 
       - name: "Docker Hub"
-        subtitle: "容器镜像仓库"
+        subtitle: "Docker 镜像仓库"
         icon: "fab fa-docker"
         url: "https://hub.docker.com"
+        target: "_blank"
+
+      - name: "Hoppscotch"
+        subtitle: "API 接口调试工具"
+        icon: "fas fa-exchange-alt"
+        url: "https://hoppscotch.io"
+        target: "_blank"
+
+
+  # 亿科官网
+  - name: "亿科官网"
+    icon: "fas fa-building"
+    items:
+      - name: "亿科官方网站"
+        subtitle: "Shaanxi Yike Electronic Technology"
+        icon: "fas fa-industry"
+        url: "https://sxykdz.shanfeng.ink/"
+        target: "_blank"
+
+      - name: "亿科管理后台"
+        subtitle: "官网内容管理系统"
+        icon: "fas fa-user-shield"
+        url: "https://sxykdz.shanfeng.ink/admin/"
         target: "_blank"
