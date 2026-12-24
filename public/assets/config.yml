@@ -36,7 +36,7 @@ services:
       - name: "Excalidraw"
         subtitle: "在线白板与流程图"
         icon: "fas fa-pen-ruler"
-        url: "https://excalidraw.com"
+        url: "https://excalidraw.shanfeng.ink"
         target: "_blank"
 
   # 影音娱乐
