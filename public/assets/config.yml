@@ -1,7 +1,7 @@
 
 title: "Shanfeng 导航"
 subtitle: "Personal Digital Workspace"
-logo: "assets/logo.png"
+logo: "https://cloudflare.shanfeng.ink/file/1798084957003_63998518.png"
 
 header: true
 footer: false
@@ -63,6 +63,12 @@ services:
         subtitle: "网站部署管理"
         icon: "fas fa-layer-group"
         url: "https://dash.cloudflare.com/?to=/:account/pages"
+        target: "_blank"
+
+      - name: "Cloudflare 控制台"
+        subtitle: "个人 Cloudflare 服务管理"
+        icon: "fas fa-cloud"
+        url: "https://cloudflare.shanfeng.ink/"
         target: "_blank"
 
       - name: "OpenFlareStack"
