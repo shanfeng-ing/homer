@@ -20,6 +20,12 @@ services:
         url: "https://tools.shanfeng.ink"
         target: "_blank"
 
+      - name: "万能提醒"
+        subtitle: "每日打卡与天气农历提醒"
+        icon: "fas fa-bell"
+        url: "https://checkin.shanfeng.ink"
+        target: "_blank"
+
       - name: "GitHub"
         subtitle: "代码托管与开源项目"
         icon: "fab fa-github"
@@ -88,7 +94,6 @@ services:
         url: "https://hoppscotch.io"
         target: "_blank"
 
-
   # 亿科官网
   # - name: "亿科官网"
   #   icon: "fas fa-building"
@@ -103,4 +108,4 @@ services:
   #       subtitle: "官网内容管理系统"
   #       icon: "fas fa-user-shield"
   #       url: "https://sxykdz.shanfeng.ink/admin/"
-  #       target: "_blank"这是现在的导航，界面有点不好看
+  #       target: "_blank"
